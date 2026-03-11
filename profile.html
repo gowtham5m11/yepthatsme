@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | yep.thatsme</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header (Same as index.html) -->
+    <header class="site-header">
+        <div class="header-left">
+            <a href="index.html" class="logo">yep.thatsme</a>
+        </div>
+        
+        <div class="header-center">
+            <div class="search-bar">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" class="search-input" placeholder="Search for other users, projects, or interests...">
+            </div>
+        </div>
+
+        <div class="header-right">
+            <div class="profile-menu-container" id="profile-menu-container">
+                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="Profile" class="profile-icon" id="profile-icon">
+                <div class="profile-dropdown" id="profile-dropdown">
+                    <div class="dropdown-header">
+                        <span class="dropdown-name">Me</span>
+                        <span class="dropdown-handle">@yepthatsme</span>
+                    </div>
+                    <div class="dropdown-divider"></div>
+                    <a href="index.html" class="dropdown-item">Back to Feed</a>
+                    <a href="#" class="dropdown-item text-danger">Logout</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="profile-container">
+            
+            <!-- Profile Header Section -->
+            <section class="profile-header-card fade-in">
+                <div class="profile-header-top">
+                    <div class="profile-avatar-large-container">
+                        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="Profile Layout" class="profile-avatar-large">
+                    </div>
+                    <div class="profile-info">
+                        <h1 class="profile-name">Me</h1>
+                        <span class="profile-handle">@yepthatsme</span>
+                        <p class="profile-bio">Software Engineer & Design Enthusiast. Building tools that make life easier. Always learning new things.</p>
+                        <div class="profile-stats">
+                            <span class="stat"><strong>1.2k</strong> followers</span>
+                            <span class="stat"><strong>340</strong> following</span>
+                        </div>
+                    </div>
+                    <div class="profile-actions">
+                        <button class="btn btn-primary">Edit Profile</button>
+                    </div>
+                </div>
+            </section>
+
+            <div class="profile-grid">
+                
+                <!-- Left Column: Interests & Goals -->
+                <div class="profile-grid-column fade-in" style="animation-delay: 0.1s;">
+                    
+                    <!-- Goals Section -->
+                    <div class="profile-module">
+                        <h2 class="module-title">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="module-icon"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                            Current Goals
+                        </h2>
+                        <ul class="goal-list">
+                            <li class="goal-item">
+                                <div class="goal-checkbox">
+                                    <svg viewBox="0 0 24 24" class="checkbox-pending"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"></circle></svg>
+                                </div>
+                                <span>Master WebGL shader programming</span>
+                            </li>
+                            <li class="goal-item">
+                                <div class="goal-checkbox completed">
+                                    <svg viewBox="0 0 24 24" class="checkbox-completed"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><polyline points="22 4 12 14.01 9 11.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline></svg>
+                                </div>
+                                <span class="text-completed">Launch the Alpha version of the productivity app</span>
+                            </li>
+                            <li class="goal-item">
+                                <div class="goal-checkbox">
+                                    <svg viewBox="0 0 24 24" class="checkbox-pending"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"></circle></svg>
+                                </div>
+                                <span>Read 12 technical books this year</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Interests Section -->
+                    <div class="profile-module">
+                        <h2 class="module-title">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="module-icon"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                            Interests
+                        </h2>
+                        
+                        <div class="interest-group">
+                            <h3 class="interest-subtitle">Current Obsessions</h3>
+                            <div class="tag-cloud">
+                                <span class="tag tag-current">Machine Learning</span>
+                                <span class="tag tag-current">UI/UX Design</span>
+                                <span class="tag tag-current">Mechanical Keyboards</span>
+                                <span class="tag tag-current">Rust</span>
+                            </div>
+                        </div>
+
+                        <div class="interest-group mt-16">
+                            <h3 class="interest-subtitle">Past Interests</h3>
+                            <div class="tag-cloud">
+                                <span class="tag tag-past">Game Development</span>
+                                <span class="tag tag-past">Photography</span>
+                                <span class="tag tag-past">Arduino</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Column: Achievements & Possessions -->
+                <div class="profile-grid-column fade-in" style="animation-delay: 0.2s;">
+                    
+                    <!-- Achievements Section -->
+                    <div class="profile-module">
+                        <div class="module-header-flex">
+                            <h2 class="module-title">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="module-icon"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                Top Achievements
+                            </h2>
+                            <button class="btn-icon-small" title="Add Achievement">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            </button>
+                        </div>
+                        
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">Oct 2025</span>
+                                    <h4 class="timeline-title">Speaker at JSConf EU</h4>
+                                    <p class="timeline-desc">Gave a talk on optimizing frontend architectures for scale to over 500 attendees.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">Jan 2025</span>
+                                    <h4 class="timeline-title">Reached 5k GitHub Stars</h4>
+                                    <p class="timeline-desc">My open-source animation library hit a major milestone.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">2023</span>
+                                    <h4 class="timeline-title">Graduated University</h4>
+                                    <p class="timeline-desc">B.S. in Computer Science with a focus on Human-Computer Interaction.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Valuable Possessions Section -->
+                    <div class="profile-module">
+                        <h2 class="module-title">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="module-icon"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                            Valuable Possessions
+                        </h2>
+                        <p class="module-desc">Things I treasure, both physical and digital.</p>
+                        
+                        <div class="possession-grid">
+                            <div class="possession-card">
+                                <div class="possession-icon-wrapper" style="background-color: rgba(210, 168, 255, 0.1); color: #d2a8ff;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                                </div>
+                                <div class="possession-info">
+                                    <h4>Custom Keeb</h4>
+                                    <span>Tofu65 with Holy Pandas</span>
+                                </div>
+                            </div>
+                            
+                            <div class="possession-card">
+                                <div class="possession-icon-wrapper" style="background-color: rgba(63, 185, 80, 0.1); color: #3fb950;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                </div>
+                                <div class="possession-info">
+                                    <h4>Early Contributor</h4>
+                                    <span>React Core Team Badge</span>
+                                </div>
+                            </div>
+                            
+                            <div class="possession-card">
+                                <div class="possession-icon-wrapper" style="background-color: rgba(88, 166, 255, 0.1); color: #58a6ff;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="8" y1="12" x2="16" y2="12"></line><line x1="12" y1="8" x2="12" y2="16"></line></svg>
+                                </div>
+                                <div class="possession-info">
+                                    <h4>3D Printer</h4>
+                                    <span>Prusa i3 MK3S+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
